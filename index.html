@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>URBANVIBES</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:'Inter',sans-serif;background:#fff;color:#111}
+    header{display:flex;justify-content:space-between;align-items:center;padding:20px 40px;border-bottom:1px solid #eee}
+    header h1{font-family:'Playfair Display',serif;font-size:24px;letter-spacing:2px}
+    nav a{margin:0 15px;text-decoration:none;color:#111;font-size:14px;cursor:pointer}
+    nav a:hover{opacity:.5}
+
+    /* IMAGEN CORREGIDA (link directo funcional) */
+    .hero{
+      height:70vh;
+      background:url('https://i.pinimg.com/736x/9d/83/08/9d8308e24d9baa2bf58f4dbdc947facf.jpg') center/cover no-repeat;
+      display:flex;align-items:center;justify-content:center;color:white;text-align:center
+    }
+
+    .hero h2{font-size:40px;font-weight:300;letter-spacing:3px}
+    .section{display:none}
+    .active{display:block}
+    .products{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px;padding:60px}
+    .card{position:relative;overflow:hidden}
+    .card img{width:100%;height:400px;object-fit:cover;transition:.5s}
+    .card:hover img{transform:scale(1.05)}
+    .info{padding:15px 5px}
+    .info h3{font-size:14px;font-weight:400}
+    .price{font-size:13px;margin-top:5px}
+
+    .btn{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);background:black;color:white;padding:10px 20px;font-size:12px;opacity:0;transition:.3s}
+    .card:hover .btn{opacity:1}
+
+    .fav{
+      position:absolute;
+      top:15px;
+      right:15px;
+      font-size:20px;
+      color:white;
+      cursor:pointer;
+    }
+
+    footer{border-top:1px solid #eee;padding:40px;text-align:center;font-size:13px;color:#777}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>URBANVIBES</h1>
+  <nav>
+    <a onclick="showSection('home')">Inicio</a>
+    <a onclick="showSection('hombre')">Hombre</a>
+    <a onclick="showSection('mujer')">Mujer</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="section active">
+  <div class="hero">
+    <h2>NEW COLLECTION 2026</h2>
+  </div>
+</section>
+
+<!-- HOMBRE -->
+<section id="hombre" class="section">
+  <div class="products">
+
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/ed/7b/d5/ed7bd5a9174ff2ee877af2bf7cc87754.jpg">
+      <div class="btn">Comprar</div>
+      <div class="info"><h3>Casaca Urbana</h3><div class="price">S/ 59.90</div></div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/24/76/6f/24766f2af91db875bb0a79d99cea29a3.jpg">
+      <div class="btn">Comprar</div>
+      <div class="info"><h3>Jeans Slim Fit</h3><div class="price">S/ 89.90</div></div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/6a/03/42/6a0342742b117f561f41db9e4945330c.jpg">
+      <div class="btn">Comprar</div>
+      <div class="info"><h3>Polo Basico</h3><div class="price">S/ 39.90</div></div>
+    </div>
+ <div class="card"><img src="https://i.pinimg.com/736x/7f/6d/5e/7f6d5e0285856d41787fa14d4570daff.jpg"><div class="btn">Comprar</div><div class="info"><h3>Hobo Vera</h3><div class="price">S/ 119.90</div></div></div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/11/1f/ff/111fff7eafe3aa98b323ea5c9c47e208.jpg">
+      <div class="btn">Comprar</div>
+      <div class="info"><h3>Zapatillas</h3><div class="price">S/ 69.90</div></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MUJER -->
+<section id="mujer" class="section">
+  <div class="products">
+
+    <div class="card"><img src="https://i.pinimg.com/736x/fd/40/d2/fd40d2c1eefc299b8fe3c80a6d483a2a.jpg"><div class="btn">Comprar</div><div class="info"><h3>Sueter Destroyed</h3><div class="price">S/ 79.90</div></div></div>
+    <div class="card"><img src="https://i.pinimg.com/736x/e6/53/c7/e653c7f8bea8797314409ddbd1566d91.jpg"><div class="btn">Comprar</div><div class="info"><h3>Casaca Azaia</h3><div class="price">S/ 55.90</div></div></div>
+    <div class="card"><img src="https://i.pinimg.com/736x/5b/62/dc/5b62dc506931eff0c05613ae687fc590.jpg"><div class="btn">Comprar</div><div class="info"><h3>Conjunto Urbano</h3><div class="price">S/ 159.90</div></div></div>
+    <div class="card"><img src="https://i.pinimg.com/736x/62/0e/f3/620ef3d3567d428127e906758594ae3a.jpg"><div class="btn">Comprar</div><div class="info"><h3>Sueter AllSaints</h3><div class="price">S/ 59.90</div></div></div>
+    <div class="card"><img src="https://i.pinimg.com/736x/b8/47/47/b84747acb3f7ae4fc9cac30dfe9863cd.jpg"><div class="btn">Comprar</div><div class="info"><h3>Bolso Y2K</h3><div class="price">S/ 69.90</div></div></div>
+    <div class="card"><img src="https://i.pinimg.com/736x/fa/9c/eb/fa9ceb0334614a55f772e5993c3c173f.jpg"><div class="btn">Comprar</div><div class="info"><h3>Conjunto Mezclilla</h3><div class="price">S/ 149.90</div></div></div>
+    <div class="card"><img src="https://i.pinimg.com/736x/fd/ea/4f/fdea4f9b0a33050104e23b523935c178.jpg"><div class="btn">Comprar</div><div class="info"><h3>Conjunto Urbano</h3><div class="price">S/ 159.90</div></div></div>
+    <div class="card"><img src="https://i.pinimg.com/736x/4a/9c/ee/4a9ceee8b1c0f39d716270476c7b9bf8.jpg"><div class="btn">Comprar</div><div class="info"><h3>Sudadera Casual</h3><div class="price">S/ 89.90</div></div></div>
+    <div class="card"><img src="https://i.pinimg.com/736x/be/b0/bb/beb0bb299d609d1ec9a6bfe2601f41e5.jpg"><div class="btn">Comprar</div><div class="info"><h3>Pantalon Cargo</h3><div class="price">S/ 139.90</div></div></div>
+
+  </div>
+</section>
+
+<footer>
+  © 2026 Urbanvibes — Envíos a todo Perú | WhatsApp: 987 234 263
+</footer>
+
+<script>
+function showSection(id){
+  document.querySelectorAll('.section').forEach(sec=>sec.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  window.scrollTo(0,0);
+}
+
+let favoritos = JSON.parse(localStorage.getItem('favoritos')) || [];
+
+function toggleFavorito(nombre, el){
+  if(favoritos.includes(nombre)){
+    favoritos = favoritos.filter(f=>f!==nombre);
+    el.innerHTML = "♡";
+  } else {
+    favoritos.push(nombre);
+    el.innerHTML = "♥";
+  }
+  localStorage.setItem('favoritos', JSON.stringify(favoritos));
+}
+
+window.onload = ()=>{
+  document.querySelectorAll('.card').forEach(card=>{
+    const nombre = card.querySelector('h3').innerText;
+    const fav = document.createElement('div');
+    fav.classList.add('fav');
+
+    fav.innerHTML = favoritos.includes(nombre) ? "♥" : "♡";
+
+    fav.onclick = ()=>toggleFavorito(nombre, fav);
+    card.appendChild(fav);
+  });
+}
+</script>
+
+</body>
+</html>
